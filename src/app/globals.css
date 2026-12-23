@@ -1,0 +1,5 @@
+@import "tailwindcss";
+body{@apply bg-[#F8FAFC] text-[#111827] antialiased}
+.card{@apply rounded-xl border border-slate-200 bg-white}
+.field{@apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm outline-none focus:border-[#635BFF] focus:ring-4 focus:ring-[#635BFF]/15}
+.btn{@apply rounded-lg bg-[#635BFF] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#5048e5] disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#635BFF]}
